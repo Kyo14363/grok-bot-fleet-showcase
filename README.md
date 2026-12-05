@@ -67,6 +67,34 @@ If screenshots are added to a future public repository, capture them from a **fi
 - If a table is visible, keep it inside its horizontal scroller and fill it with short invented labels only.
 - Do not include build logs, check output, or file digests in the frames.
 
+## Screenshots
+
+The images below were captured from a fixture build of the static generator, not from a live daily run. **Synthetic fixture data.** Card titles, dates, bodies, and status lines are invented. After the build, source paths in the generated files were rewritten to the neutral prefix `/demo`. Headless Chrome was used, so the frames have no browser address bar.
+
+### Home, 375 px wide
+
+![Home page on a 375-pixel-wide phone viewport](screenshots/mobile-home.png)
+
+The home page in a single column: a short header, search, today's overview pills, the engineering-line plain-language cards (including a decision card) near the top, then groups A, B, and C, with thumb-sized group tabs fixed at the bottom.
+
+### One day page, 375 px wide
+
+![Day page for 2030-01-08 on a 375-pixel-wide phone viewport](screenshots/mobile-day.png)
+
+A historical day snapshot for 2030-01-08. Group order stays A, B, C, then a short note pointing to the home page for the engineering-line cards.
+
+### History index, 375 px wide
+
+![History index on a 375-pixel-wide phone viewport](screenshots/mobile-history.png)
+
+The date index for the five-day fixture window, with per-day status counts.
+
+### Home, desktop width
+
+![Home page at a 1280-by-900 desktop viewport](screenshots/desktop-home.png)
+
+The same home page at 1280×900. Group tabs sit in the header, and the overview pills wrap into a row.
+
 ## 繁中摘要
 
 這份說明展示的是一種重度使用方式：用二十多隻分工的 Grok Bot 一起做日常工作，而不是只用單一對話窗。
